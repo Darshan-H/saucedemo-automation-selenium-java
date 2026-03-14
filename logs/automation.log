@@ -1,0 +1,105 @@
+2026-03-13 19:10:39 [INFO ] TestListener - ====== Suite Started: Regression Tests ======
+2026-03-13 19:10:40 [INFO ] BaseTest - Opening browser...
+2026-03-13 19:10:46 [INFO ] BaseTest - Browser opened successfully
+2026-03-13 19:10:46 [INFO ] BaseTest - Browser opened successfully
+2026-03-13 19:10:47 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:47 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:47 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:47 [INFO ] TestListener - TEST STARTED: loginWithEmptyUsernameEmptyPasswordTest
+2026-03-13 19:10:47 [INFO ] LoginTest - Starting login with Empty Username Empty password test
+2026-03-13 19:10:47 [INFO ] LoginTest - loginWithEmptyUsernameEmptyPasswordTest PASSED
+2026-03-13 19:10:47 [INFO ] TestListener - TEST PASSED: loginWithEmptyUsernameEmptyPasswordTest
+2026-03-13 19:10:47 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:47 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:47 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:47 [INFO ] TestListener - TEST STARTED: loginWithEmptyUsernameValidPasswordTest
+2026-03-13 19:10:47 [INFO ] LoginTest - Starting login with Empty Username and Valid password test
+2026-03-13 19:10:48 [INFO ] LoginTest - loginWithEmptyUsernameValidPasswordTest PASSED
+2026-03-13 19:10:48 [INFO ] TestListener - TEST PASSED: loginWithEmptyUsernameValidPasswordTest
+2026-03-13 19:10:48 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:48 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:48 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:48 [INFO ] TestListener - TEST STARTED: loginWithInvalidPasswordTest
+2026-03-13 19:10:48 [INFO ] LoginTest - Starting login with Invalid password test
+2026-03-13 19:10:48 [INFO ] LoginTest - loginWithInvalidPasswordTest PASSED
+2026-03-13 19:10:48 [INFO ] TestListener - TEST PASSED: loginWithInvalidPasswordTest
+2026-03-13 19:10:48 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:48 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:48 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:48 [INFO ] TestListener - TEST STARTED: loginWithInvalidUsernameInvalidPasswordTest
+2026-03-13 19:10:48 [INFO ] LoginTest - Login with Invalid Username and Password test started
+2026-03-13 19:10:49 [INFO ] LoginTest - loginWithInvalidUsernameInvalidPasswordTest PASSED
+2026-03-13 19:10:49 [INFO ] TestListener - TEST PASSED: loginWithInvalidUsernameInvalidPasswordTest
+2026-03-13 19:10:49 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:49 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:49 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:49 [INFO ] TestListener - TEST STARTED: loginWithInvalidUsernameTest
+2026-03-13 19:10:49 [INFO ] LoginTest - Starting login with Invalid Username test
+2026-03-13 19:10:49 [INFO ] LoginTest - loginWithInvalidUsernameTest PASSED
+2026-03-13 19:10:49 [INFO ] TestListener - TEST PASSED: loginWithInvalidUsernameTest
+2026-03-13 19:10:49 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:49 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:49 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:49 [INFO ] TestListener - TEST STARTED: loginWithValidUsernameEmptyPasswordTest
+2026-03-13 19:10:49 [INFO ] LoginTest - Starting login with Valid username Empty password test
+2026-03-13 19:10:49 [INFO ] LoginTest - loginWithValidUsernameEmptyPasswordTest PASSED
+2026-03-13 19:10:49 [INFO ] TestListener - TEST PASSED: loginWithValidUsernameEmptyPasswordTest
+2026-03-13 19:10:49 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:49 [INFO ] LoginTest - Navigating to login page...
+2026-03-13 19:10:49 [INFO ] LoginTest - Login page loaded successfully...
+2026-03-13 19:10:49 [INFO ] TestListener - TEST STARTED: validLoginTest
+2026-03-13 19:10:49 [INFO ] LoginTest - Starting valid login test
+2026-03-13 19:10:50 [INFO ] LoginTest - validLoginTest PASSED
+2026-03-13 19:10:50 [INFO ] TestListener - TEST PASSED: validLoginTest
+2026-03-13 19:10:51 [INFO ] BaseTest - Browser closed
+2026-03-13 19:10:51 [INFO ] BaseTest - Opening browser...
+2026-03-13 19:10:54 [INFO ] BaseTest - Browser opened successfully
+2026-03-13 19:10:54 [INFO ] BaseTest - Browser opened successfully
+2026-03-13 19:10:56 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:56 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:56 [INFO ] TestListener - TEST STARTED: addSpecificProductToCartTest
+2026-03-13 19:10:56 [INFO ] ProductTest - Running: addSpecificProductToCartTest
+2026-03-13 19:10:57 [INFO ] ProductTest - addSpecificProductToCartTest PASSED
+2026-03-13 19:10:57 [INFO ] TestListener - TEST PASSED: addSpecificProductToCartTest
+2026-03-13 19:10:57 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:57 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:57 [INFO ] TestListener - TEST STARTED: addToCartTest
+2026-03-13 19:10:57 [INFO ] ProductTest - Running: addToCartTest
+2026-03-13 19:10:57 [ERROR] TestListener - TEST FAILED: addToCartTest
+2026-03-13 19:10:57 [ERROR] TestListener - Reason: Cart should be empty initially expected [0] but found [1]
+2026-03-13 19:10:57 [INFO ] BaseTest - Screenshot saved: C:\Users\darsh\IdeaProjects\Automation_Framework_2026/reports/screenshots/addToCartTest_20260313_191057.png
+2026-03-13 19:10:57 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:58 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:58 [INFO ] TestListener - TEST STARTED: allProductsDisplayedTest
+2026-03-13 19:10:58 [INFO ] ProductTest - Running: allProductDisplayedTest
+2026-03-13 19:10:58 [INFO ] ProductTest - All products are displayed
+2026-03-13 19:10:58 [INFO ] TestListener - TEST PASSED: allProductsDisplayedTest
+2026-03-13 19:10:58 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:58 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:58 [INFO ] TestListener - TEST STARTED: productPageLoadsTest
+2026-03-13 19:10:58 [INFO ] ProductTest - Running: productsPageLoadsTest
+2026-03-13 19:10:58 [INFO ] ProductTest - Products page loaded successfully
+2026-03-13 19:10:58 [INFO ] TestListener - TEST PASSED: productPageLoadsTest
+2026-03-13 19:10:58 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:58 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:58 [INFO ] TestListener - TEST STARTED: sortByHighToLowTest
+2026-03-13 19:10:59 [INFO ] ProductTest - Selected dropdown by the option: hilo
+2026-03-13 19:10:59 [INFO ] ProductTest - Got the each product price list after filtering the product [49.99, 29.99, 15.99, 15.99, 9.99, 7.99]
+2026-03-13 19:10:59 [INFO ] ProductTest - Products are in Descending order:[49.99, 29.99, 15.99, 15.99, 9.99, 7.99]
+2026-03-13 19:10:59 [INFO ] TestListener - TEST PASSED: sortByHighToLowTest
+2026-03-13 19:10:59 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:59 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:59 [INFO ] TestListener - TEST STARTED: sortByPriceLowToHighTest
+2026-03-13 19:10:59 [INFO ] ProductTest - Running: sortByPriceLowToHighTest
+2026-03-13 19:10:59 [INFO ] ProductTest - Selected filter dropdown by the value: lohi
+2026-03-13 19:10:59 [INFO ] ProductTest - Got the product price list after filtering the product [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-03-13 19:10:59 [INFO ] ProductTest - Products are in Ascending order:[7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-03-13 19:10:59 [INFO ] TestListener - TEST PASSED: sortByPriceLowToHighTest
+2026-03-13 19:10:59 [INFO ] BaseTest - Navigated to: https://www.saucedemo.com
+2026-03-13 19:10:59 [INFO ] ProductTest - Successfully logged into Product page
+2026-03-13 19:10:59 [INFO ] TestListener - TEST STARTED: specificProductVisibleTest
+2026-03-13 19:10:59 [INFO ] ProductTest - Running: specificProductVisibleTest
+2026-03-13 19:11:02 [INFO ] ProductTest - Specific product is visible
+2026-03-13 19:11:02 [INFO ] TestListener - TEST PASSED: specificProductVisibleTest
+2026-03-13 19:11:04 [INFO ] BaseTest - Browser closed
+2026-03-13 19:11:04 [INFO ] TestListener - ====== Suite Finished: Regression Tests ======

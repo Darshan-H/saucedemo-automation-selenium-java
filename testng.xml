@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="SauceDemo Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.saucedemo.utils.TestListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.automation.saucedemo.tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="Product Tests">
+        <classes>
+            <class name="com.automation.saucedemo.tests.ProductTest"/>
+        </classes>
+    </test>
+
+
+</suite>
